@@ -1,0 +1,14 @@
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\bin\Debug\net10.0\StudnetTracker.exe
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\bin\Debug\net10.0\StudnetTracker.deps.json
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\bin\Debug\net10.0\StudnetTracker.runtimeconfig.json
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\bin\Debug\net10.0\StudnetTracker.dll
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\bin\Debug\net10.0\StudnetTracker.pdb
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.AssemblyInfoInputs.cache
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.AssemblyInfo.cs
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.csproj.CoreCompileInputs.cache
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.dll
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\refint\StudnetTracker.dll
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.pdb
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\StudnetTracker.genruntimeconfig.cache
+C:\Users\gmanj\OneDrive - University of Manitoba\cSharpProj\StudentTrackerCourse\StudnetTracker\obj\Debug\net10.0\ref\StudnetTracker.dll
