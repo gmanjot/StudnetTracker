@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudnetTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36b7d60ce9877611a48c6a3ddb208864010de949")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudnetTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudnetTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

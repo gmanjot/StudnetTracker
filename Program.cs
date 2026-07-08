@@ -1,9 +1,10 @@
 ﻿using StudentTracker.Services;
 using StudnetTracker.Models;
+using StudentTracker.Data;
 
-AssignmentService assignmentService =
-    new AssignmentService();
+using StudentTrackerContext db = new StudentTrackerContext();
 
+AssignmentService assignmentService = new AssignmentService(db);
 bool running = true;
 
 while (running)

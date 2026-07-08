@@ -1,13 +1,18 @@
 using StudnetTracker.Models;
+using Microsoft.EntityFrameworkCore;
+using StudentTracker.Data;
 
 namespace StudentTracker.Services;
 
 public class AssignmentService
 {
-    private readonly List<Assignment> _assignments =
-        new List<Assignment>();
 
-    private int _nextId = 1;
+    private readonly StudentTrackerContext _db;
+
+    public AssignmentService(StudentTrackerContext db)
+    {
+        _db = db;
+    }
 
     public Assignment AddAssignment(
         string title,
@@ -16,23 +21,21 @@ public class AssignmentService
     {
         Assignment assignment = new Assignment
         {
-            Id = _nextId,
             Title = title,
             Course = course,
             DueDate = dueDate,
             isCompleted = false
         };
 
-        _nextId++;
-
-        _assignments.Add(assignment);
-
+        _db.Assignments.Add(assignment);
+        _db.SaveChanges();
         return assignment;
     }
 
     public List<Assignment> GetAllAssignments()
     {
-        return _assignments
+        return _db.Assignments
+            .AsNoTracking()
             .OrderBy(a => a.DueDate)
             .ToList();
     }
@@ -40,7 +43,7 @@ public class AssignmentService
     public bool MarkComplete(int id)
     {
         Assignment? assignment =
-            _assignments.FirstOrDefault(a => a.Id == id);
+            _db.Assignments.Find(id);
 
         if (assignment == null)
         {
@@ -49,32 +52,39 @@ public class AssignmentService
 
         assignment.isCompleted = true;
 
+        _db.SaveChanges();
+
         return true;
     }
 
     public bool DeleteAssignment(int id)
     {
         Assignment? assignment =
-            _assignments.FirstOrDefault(a => a.Id == id);
+            _db.Assignments.Find(id);
 
         if (assignment == null)
         {
             return false;
         }
 
-        _assignments.Remove(assignment);
+        _db.Assignments.Remove(assignment);
+
+        _db.SaveChanges();
 
         return true;
     }
 
     public List<Assignment> GetOverdueAssignments()
     {
-        return _assignments
+        DateTime today = DateTime.Today;
+        return _db.Assignments
+            .AsNoTracking()
             .Where(a =>
                 !a.isCompleted &&
-                a.DueDate.Date < DateTime.Today
+                a.DueDate < today
             )
             .OrderBy(a => a.DueDate)
             .ToList();
     }
+
 }
